@@ -12,6 +12,14 @@ app.get('/', (req, res) => {
     res.sendFile(path.join(__dirname, 'views', 'index.html'));
 });
 
+app.get('/boletas', (req, res) => {
+    res.sendFile(__dirname + '/views/boletas.html');
+});
+
+app.get('/boletas', (req, res) => {
+    res.sendFile(__dirname + '/views/jugadores.html');
+});
+
 app.listen(PORT, () => {
     console.log(`Servidor funcionando en puerto ${PORT}`);
 });

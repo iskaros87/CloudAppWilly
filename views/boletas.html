@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boletas Mundial 2026</title>
+</head>
+<body>
+    <form action="/guardar-datos" method="POST">
+    <label for="nombre">Nombre del cliente:</label>
+    <input type="text" id="nombre" name="nombre" required>
+
+    <label for="correo">Correo electrónico:</label>
+    <input type="email" id="correo" name="correo" required>
+
+    <label for="asunto">Asunto de reserva:</label>
+    <select id="asunto" name="asunto">
+        <option value="cali">Reserva primera fila</option>
+        <option value="palmira">Reserva fila en general</option>
+    </select>
+
+    <button type="submit">Enviar Solicitud</button>
+</form>
+</body>
+</html>

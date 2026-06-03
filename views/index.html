@@ -7,8 +7,8 @@
 
     <style>
         body{
-            font-family: Arial, sans-serif;
-            background-color: #f4f6f9;
+            font-family: Arial, sans-serif,;
+            background-color: #000000;
             text-align: center;
             padding-top: 60px;
         }
@@ -23,33 +23,61 @@
         }
 
         h1{
-            color: #0077cc;
+            color: #ff0000;
         }
 
         p{
             font-size: 18px;
+            font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            color: #000000;
+            margin-bottom: 10px;    
         }
     </style>
 </head>
 <body>
 
     <div class="contenedor">
-        <h1>Aplicación en la Nube ☁️</h1>
+        <h1>Mi pagina de inicio ⚽</h1>
 
-        <p><strong>Estudiante:</strong> Juan Pérez</p>
+        <p><strong>Aprendiz:</strong> William Osorio</p>
 
-        <p>La aplicación está alojada en la nube correctamente.</p>
+        <p>La aplicación está en total funcionamiento</p>
 
-        <p>Servidor funcionando 24/7 desde internet.</p>
+        <p>Servidor en su funcionamiento correspondio a cualquier hora y tiempo.</p>
 
         <p id="fecha"></p>
+
+        <img src="https://revistalaliga.com/wp-content/uploads/2025/10/FIFA-@adidasfootball-scaled-e1759456910578.jpeg" alt="mundial2026" width="700" height="300">
+
+        <nav>
+    <ul>
+        <li><a href="views/index.html">Inicio</a></li>
+        <li><a href="views/info.html">Infomacion</a></li>
+        <li><a href="views/jugadores.html">Jugadores</a></li>
+        <li><a href="views/premios.html">Premios</a></li>
+        <li><a href="views/boletas.html">Boletas Mundial</a></li>
+    </ul>
+</nav>
     </div>
+    <div id="estado-sistema"></div>
 
     <script>
         const fecha = new Date();
 
         document.getElementById("fecha").innerHTML =
             "Fecha y hora: " + fecha;
+        
+        const datosDinamicos = {
+        estado: "Conectado",
+        usuariosActivos: 14,
+        ultimaActualizacion: new Date().toLocaleTimeString()
+    };
+
+    document.getElementById("estado-sistema").innerHTML = `
+        <p><strong>Estado del Servidor:</strong> ${datosDinamicos.estado}</p>
+        <p><strong>Usuarios en línea:</strong> ${datosDinamicos.usuariosActivos}</p>
+        <p><em>Último chequeo: ${datosDinamicos.ultimaActualizacion}</em></p>
+    `;
     </script>
 
 </body>
